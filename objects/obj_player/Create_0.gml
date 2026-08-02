@@ -1,6 +1,9 @@
 //Herda o evento
 event_inherited()
 
+//Me tornando alvo da camera
+global.camera_target = id
+
 //Direção
 dir = 1
 
