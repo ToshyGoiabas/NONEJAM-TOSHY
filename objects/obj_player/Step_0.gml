@@ -80,6 +80,41 @@ else
 	coyote_time-=global.second	
 }
 
+//Vendo se ativei coisas
+var _inter = instance_place(x,y,obj_interactive_parent)
+
+if(_inter)
+{
+	//Ativar
+	if(_inter.key == NULL)
+	{
+		//ativa direto
+		if(_inter.activate == false)
+		{
+			with(_inter)
+			{
+				action()	
+			}
+			
+			_inter.activate = true
+		}
+	}
+	
+	else
+	{
+		//ativa com a tecla
+		if(_inter.key && _inter.activate == false)
+		{
+			with(_inter)
+			{
+				action()	
+			}
+			
+			_inter.activate = true
+		}
+	}
+}
+
 //Herda o evento
 event_inherited()
 

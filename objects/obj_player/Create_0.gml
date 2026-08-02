@@ -1,6 +1,9 @@
 //Herda o evento
 event_inherited()
 
+//Profundidade
+depth = -1
+
 //Me tornando alvo da camera
 global.camera_target = id
 

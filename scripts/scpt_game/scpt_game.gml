@@ -12,7 +12,7 @@ function camera_follow_target()
 	static yborder = global.camera_height / 2
 	
 	//Segue o alvo
-	cam_x = global.camera_target.x - xborder
+	cam_x = lerp(cam_x,global.camera_target.x - xborder,0.25)
 	cam_y = lerp(cam_y,global.camera_target.y - yborder,0.1)
 	
 	//Limitando
