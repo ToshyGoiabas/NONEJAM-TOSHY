@@ -1,0 +1,1 @@
+draw_text(20,20,"MOTION: " + string(global.motion * 100))
