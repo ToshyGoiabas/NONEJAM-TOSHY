@@ -19,3 +19,4 @@ camera_set_view_pos(view_camera[0],global.camera_target.x - global.camera_width 
 global.motion = 1
 global.slow_motion_seconds = 0
 global.slow_motion_insta = false
+global.lancer_index = 0

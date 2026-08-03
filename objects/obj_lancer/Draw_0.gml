@@ -1,0 +1,1 @@
+if(state != NULL) draw_self()

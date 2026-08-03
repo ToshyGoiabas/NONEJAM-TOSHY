@@ -1,0 +1,1 @@
+lancer_target_timer = 1.5

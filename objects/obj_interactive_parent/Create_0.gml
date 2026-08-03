@@ -10,3 +10,5 @@ action = function()
 {
 	//show_message("voce ativou algo :)")	
 }
+
+action_is_executed = false
